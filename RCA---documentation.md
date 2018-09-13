@@ -11,4 +11,4 @@ The main function of the module is taking commands from the _"planner"_ and tran
 You should know this module contain two objects: _commonSocket_ and _Switch_
 * _commonSocket_ contain a non-blocking socket to communicate with other modules. a non-blocking socket is synchronised by handmade mutex that allow to read or write information
 * _commonSocket_ actually use two threads. First thread always try listen socket. Second thread always try to write something.
-* _Switch_ is an difficult object that contain a lot of _commonSocket's_ that communicate with _"control units"_ and _"planner"_
+* _Switch_ is an difficult object that contain a lot of _commonSocket's_ that communicate with _"control units"_ and _"planner"_. _Switch_ monitoring then a _commonSocket_ can read or write some information and change an mutex values.
