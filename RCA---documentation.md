@@ -16,4 +16,4 @@ You should know this module contain two objects: _commonSocket_ and _Switch_
 **Weak spots**
 * handmade mutex
 * it can contain to much threads...
-* non-blocking sockets can make some magic Unfortunately
+* non-blocking sockets can make some magic unfortunately
