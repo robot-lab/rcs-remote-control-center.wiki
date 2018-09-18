@@ -1,0 +1,4 @@
+## The basic function
+Store information about the current location of objects on the sсene and if necessary, send this information to different modules. 
+## Realisation
+Module accept request from different modules. First of all comes information about who wants to access information and depending on this, start different threads: thread for client adapter, planner or RCA. If the client adapter is knocking, then calls the function `def client_adapter_func()` and send to client adapter information about scene, if RCA - `def rca_func()` and update information about scene, if planner - `def planner_func()` and send information about scene.
