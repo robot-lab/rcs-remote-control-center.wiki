@@ -21,8 +21,7 @@ buisness layer and unity.
 **{** 
 
      **"flag"**: **"e"** or **"0"** or **"1"**,
-
-     **"name"**: **name of task**
+     **"name"**: **name of task**,
 
      **"Scenario": [**
 
