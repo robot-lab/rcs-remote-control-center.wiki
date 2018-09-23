@@ -17,7 +17,9 @@ buisness layer and unity.
 **"id2":"someData"}**
 
 **Message from unity to BL**
+
 { 
+
      **"flag"**: **"e"** or **"0"** or **"1"**,
 
      **"name"**: **name of task**
@@ -34,5 +36,6 @@ buisness layer and unity.
 
            **"command": "special_command"}**
 
-     **]**   
+     **]**  
+ 
 }
