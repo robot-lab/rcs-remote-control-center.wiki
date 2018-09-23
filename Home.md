@@ -18,9 +18,9 @@ buisness layer and unity.
 
 **Message from unity to BL**
 
-**{** 
+    **{** 
      **"flag"**: **"e"** or **"0"** or **"1"**,
-     **"name"**: **name of task**,
+     **"name"**: **"name of task"**,
      **"Scenario": [**
         **{ "parallel": "True"** or **"False",**
            **"name": "name_of_robot",**
@@ -28,4 +28,4 @@ buisness layer and unity.
            **"energy": "energy_of_command",**
            **"command": "special_command"}**
      **]**   
-**}**
+     **}**
