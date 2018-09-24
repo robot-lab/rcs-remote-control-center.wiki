@@ -25,7 +25,7 @@
              <time>time_of_command</time>
           </element>
        </Scenario>
-       <flag>e</flag>
+       <flag>1</flag>
        <name>name of task</name>
     </root>
 
