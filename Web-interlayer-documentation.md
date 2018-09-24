@@ -25,6 +25,14 @@
              <time>time_of_command</time>
           </element>
        </Scenario>
-       <flag>1</flag>
+       <flag>e or 0 or 1</flag>
        <name>name of task</name>
     </root>
+
+**The meaning of the fields**
+* Scenario: set of commands, each command consists of the following fields
+* command: name of the defined command
+* energy: estimated energy expended
+* name: a name predefined for each robot
+* parallel: run commands in the scenario in parallel or not
+* time: estimated lead time
