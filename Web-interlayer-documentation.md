@@ -37,4 +37,4 @@
 * parallel: If true, then this and subsequent commands are executed in parallel
 * time: estimated lead time
 * name: name of scenario (unique)
-* flag: e - output, 0 - control, 1 - monitoring
+* flag: e - exit, 0 - control, 1 - monitoring
