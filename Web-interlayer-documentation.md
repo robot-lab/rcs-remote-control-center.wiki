@@ -28,10 +28,3 @@
        <flag>1</flag>
        <name>name of task</name>
     </root>
-
-**Message body of response**
-
-    <root>
-       <id1>someData</id1>
-       <id2>someData</id2>
-    </root>
