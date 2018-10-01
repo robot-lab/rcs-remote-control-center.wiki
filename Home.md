@@ -23,7 +23,7 @@ buisness layer and unity.
      "name": "name of task",
      "Scenario": 
      [
-        { "parallel": "True" or "False",
+        { "parallel": True or False,
           "name": "name_of_robot",
           "time": "time_of_command",
           "energy": "energy_of_command",
