@@ -29,7 +29,7 @@ buisness layer and unity.
           "energy": "energy_of_command",
           "command": "special_command"
         },
-        { "parallel": "True" or "False",
+        { "parallel": True or False,
           "name": "name_of_robot",
           "time": "time_of_command",
           "energy": "energy_of_command",
